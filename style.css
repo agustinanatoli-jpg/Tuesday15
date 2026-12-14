@@ -1,0 +1,2248 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html,
+body{
+    background-color: black;
+}
+
+.fondoNegro{
+    background-color: rgb(0, 0, 0);
+    font-family: Inter, sans-serif;
+    color: white;
+    min-height: 100vh;
+}
+
+main{
+    min-height: 600px;
+}
+
+.barraNav {
+    background: rgb(0, 0, 0);
+    padding: 20px 0;
+}
+
+.barraNav .ancho {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 1rem;
+}
+
+.barraSticky {
+    position: sticky;
+    top: 0;
+    z-index: 10;
+}
+
+.ancho{
+    width: 100%;
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+#logo{
+    background: url("img/logoGrande.png");
+    background-repeat: no-repeat;
+    background-size: contain;
+    width: 100%;
+    height: 218px;
+    margin: 40px 0 0 0;
+}
+
+#logo a{
+    display: block;
+    width: 100%;
+    height: 100%;
+    font-size: 0;
+}
+
+.logoSecciones{
+    background: url("img/logoBlanco.png");
+    background-repeat: no-repeat;
+    background-size: contain;
+    width: 160px;
+    height: 40px;
+    margin: 15px 0 0 0;
+    display: inline-block;
+    vertical-align: middle;
+}
+
+.logoSecciones a{
+    display: block;
+    width: 100%;
+    height: 100%;
+    font-size: 0;
+}
+
+.enlacesNavInicio {
+    width: 100%;
+}
+
+.enlacesNav {
+    flex: 1;
+}
+
+.enlacesNavInicio ul,
+.enlacesNav ul {
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    gap: 2rem;
+    list-style: none;
+}
+
+.enlacesNavInicio ul li a,
+.enlacesNav ul li a {
+    display: inline-block;
+    text-decoration: none;
+    color: rgb(97, 97, 97);
+    border-bottom: 2px solid transparent;
+    transition: color 0.3s, border-color 0.3s;
+    padding: 5px 0;
+    font-size: 1.125rem;
+    font-family: Inter, sans-serif;
+}
+
+.enlacesNavInicio ul li a:hover{
+    color: white;
+    border-bottom: 2px solid white;
+}
+
+.enlacesNav ul li a:hover{
+    border-bottom: 2px solid transparent;
+}
+
+.paginaServicios .enlacesNav ul li a:hover{
+    color: #FCC74B;
+}
+
+.paginaPortfolio .enlacesNav ul li a:hover{
+    color: #F28983;
+}
+
+.paginaTienda .enlacesNav ul li a:hover{
+    color: #E17126;
+}
+
+.paginaContacto .enlacesNav ul li a:hover{
+    color: #C8D35F;
+}
+
+.enlaceActivo {
+    color: white !important;
+    border-bottom: 2px solid white !important;
+    font-weight: 600;
+}
+
+.paginaServicios .enlaceActivo{
+    border-bottom-color: #FCC74B !important;
+}
+
+.paginaPortfolio .enlaceActivo{
+    border-bottom-color: #F28983 !important;
+}
+
+.paginaTienda .enlaceActivo{
+    border-bottom-color: #E17126 !important;
+}
+
+.paginaContacto .enlaceActivo{
+    border-bottom-color: #C8D35F !important;
+}
+
+.redes{
+    width: 100%;
+    font-size: 1.5625rem;
+    font-weight: 600;
+    border-bottom: 3px solid white;
+    padding-bottom: 5px;
+    margin-top: 50px;
+}
+
+.redes ul{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 1rem;
+    list-style: none;
+}
+
+.redes ul li{
+    margin: 0;
+    transition: transform 0.3s;
+}
+
+.footerInfo{
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 2rem;
+    padding-top: 20px;
+    padding-bottom: 50px;
+}
+
+.footerIzquierda {
+    width: 100%;
+    max-width: 300px;
+}
+
+.footerDerecha {
+    width: 100%;
+    max-width: 300px;
+    text-align: right;
+    margin-top: 40px;
+}
+
+.footerDerecha a,
+.footerDerecha a:visited,
+.footerDerecha a:hover,
+.footerDerecha a:active{
+    color: #ffffff;
+    text-decoration: none;
+}
+
+.redes ul li:hover{
+    transform: translateY(-3px);
+}
+
+.imagenIndex{
+    width: 100%;
+    height: auto;
+    margin-top: 50px;
+    margin-bottom: 50px;
+}
+
+.imagenIndex img{
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+.subtituloHero{
+    font-size: 1.875rem;
+    text-align: left;
+    width: 100%;
+    max-width: 510px;
+    font-weight: 300;
+    line-height: 1.875rem;
+    margin-bottom: 8px;
+}
+
+.parrafoHero{
+    font-size: 1.125rem;
+    text-align: left;
+    width: 100%;
+    max-width: 510px;
+    font-weight: 200;
+}
+
+.tituloIndexI{
+    font-size: 5rem;
+    text-align: left;
+    width: 100%;
+    max-width: 635px;
+    font-weight: 600;
+    line-height: 4.8125rem;
+    margin-bottom: 30px;
+}
+
+.tituloIndexD{
+    font-size: 5rem;
+    text-align: right;
+    width: 100%;
+    max-width: 620px;
+    font-weight: 600;
+    line-height: 4.8125rem;
+    margin-bottom: 30px;
+    margin-left: auto;
+    margin-top: 40px;
+}
+
+.columnasSobreNosotras{
+    display: flex;
+    align-items: flex-start;
+    gap: 9.5%;
+}
+
+.columnaIzquierdaIndex{
+    width: 60%;
+}
+
+.columnaDerechaIndex{
+    width: 30%;
+}
+
+.subtituloSobreNosotras{
+    font-size: 1.875rem;
+    text-align: left;
+    font-weight: 300;
+    line-height: 2.25rem;
+}
+
+.parrafoSobreNosotras{
+    font-size: 1.125rem;
+    text-align: left;
+    font-weight: 200;
+    line-height: 1.35rem;
+    margin-bottom: 15px;
+}
+
+.parrafoIndexI{
+    font-size: 1.125rem;
+    width: 100%;
+    max-width: 830px;
+    text-align: left;
+    font-weight: 200;
+    line-height: 1.35rem;
+    margin-bottom: 15px;
+}
+
+.parrafoIndexD{
+    font-size: 1.125rem;
+    width: 100%;
+    max-width: 830px;
+    text-align: right;
+    font-weight: 200;
+    line-height: 1.35rem;
+    margin-bottom: 15px;
+    margin-left: auto;
+}
+
+.bloqueSimple{
+    width: 100%;
+    max-width: 600px;
+    margin: 0 auto;
+    padding-top: 150px;
+    text-align: center;
+}
+
+.tituloSimple{
+    font-size: 1.875rem;
+    line-height: 2.25rem;
+    font-weight: 300;
+    margin: 0 auto 20px auto;
+    width: 100%;
+    max-width: 550px;
+}
+
+.parrafoSimple{
+    font-size: 1.125rem;
+    line-height: 1.35rem;
+    font-weight: 200;
+    width: 100%;
+    max-width: 480px;
+    margin: 0 auto 20px auto;
+}
+
+.imagenPortfolio{
+    width: 100%;
+    max-width: 470px;
+    margin: 20px auto;
+}
+
+.imagenPortfolio img{
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+.imagenContacto{
+    width: 100%;
+    max-width: 400px;
+    margin: 20px auto;
+}
+
+.imagenContacto img{
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+.mailContacto{
+    font-size: 2rem;
+    font-weight: 700;
+}
+
+.mailContacto a,
+.mailContacto a:visited,
+.mailContacto a:hover,
+.mailContacto a:active{
+    color: #fff;
+    text-decoration: none;
+}
+
+.encabezadoServicios{
+    display: grid;
+    grid-template-columns: 30% 60%;
+    column-gap: 8%;
+}
+
+.encabezadoServicios .tituloIndexI{
+    grid-column: 1 / -1;
+}
+
+.tituloServicios{
+    font-size: 1.875rem;
+    margin-bottom: 10px;
+    font-weight: 300;
+}
+
+.filaServicio{
+    display: grid;
+    grid-template-columns: 30% 60%;
+    column-gap: 8%;
+}
+
+.parrafoServicios{
+    margin-top: 20px;
+    font-size: 1.125rem;
+    line-height: 1.35rem;
+    font-weight: 200;
+}
+
+.parrafoServicios p{
+    margin-bottom: 15px;
+}
+
+.imagenesServicios{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1.25rem;
+    margin-top: 15px;
+    margin-bottom: 50px;
+}
+
+.filaServicio .imagenesServicios{
+    grid-column: 1 / -1;
+}
+
+.imagenesServicios img{
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+.subtituloServicios{
+    font-size: 1.5625rem;
+    margin-bottom: 10px;
+    font-weight: 300;
+}
+
+.subParrafoServicios{
+    margin-bottom: 50px;
+    font-size: 1.125rem;
+    line-height: 1.35rem;
+    font-weight: 200;
+}
+
+section + section{
+    margin-top: 80px;
+}
+
+.parrafoPortfolio{
+    width: 100%;
+    max-width: 600px;
+    font-size: 1.125rem;
+    line-height: 1.35rem;
+    font-weight: 200;
+}
+
+.parrafoPortfolio p{
+    margin-bottom: 25px;
+}
+
+.contacto {
+    width: 100%;
+    margin-bottom: 100px;
+}
+
+.encabezadoContacto {
+    margin-top: 40px;
+    margin-bottom: 50px;
+}
+
+.formularioContacto {
+    width: 100%;
+}
+
+.filaFormulario {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 12px;
+    margin-bottom: 20px;
+}
+
+.campoFormulario {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    width: 100%;
+    min-height: 38px;
+    padding: 6px 12px;
+    border: 2px solid white;
+    border-radius: 30px;
+    box-sizing: border-box;
+}
+
+.campoFormulario label {
+    font-family: Inter, sans-serif;
+    font-size: 1rem;
+    font-weight: 600;
+    color: white;
+    white-space: nowrap;
+}
+
+.campoFormulario input,
+.campoFormulario select,
+.campoFormulario textarea {
+    flex: 1;
+    width: 100%;
+    min-width: 0;
+    background: transparent;
+    border: none;
+    outline: none;
+    color: white;
+    font-family: Inter, sans-serif;
+    font-size: 1rem;
+    font-weight: 300;
+    margin-left: 8px;
+}
+
+.campoFormulario input:focus,
+.campoFormulario select:focus,
+.campoFormulario textarea:focus {
+    outline: none;
+}
+
+.campoFormulario select {
+    cursor: pointer;
+}
+
+.campoFormulario select option {
+    background-color: black;
+    color: white;
+}
+
+.filaCompleta {
+    grid-template-columns: 1fr;
+}
+
+.campoMensaje {
+    align-items: flex-start;
+    min-height: 70px;
+    padding-top: 12px;
+}
+
+.campoMensaje label {
+    max-width: 200px;
+    white-space: normal;
+    line-height: 1rem;
+}
+
+.campoMensaje textarea {
+    min-height: 45px;
+    resize: vertical;
+}
+
+.contenedorBoton {
+    display: flex;
+    justify-content: center;
+    margin-top: 35px;
+}
+
+.botonFormulario {
+    background-color: white;
+    color: black;
+    border: 2px solid white;
+    border-radius: 40px;
+    padding: 12px 28px;
+    font-family: Inter, sans-serif;
+    font-size: 1.5rem;
+    font-weight: 700;
+    cursor: pointer;
+    transition: background-color 0.3s, color 0.3s;
+}
+
+.botonFormulario:hover {
+    background-color: black;
+    color: white;
+}
+
+.botonMenu{
+    display: none;
+    background: transparent;
+    border: none;
+    color: white;
+    font-size: 1.8rem;
+    cursor: pointer;
+}
+
+.menuMobile{
+    display: none;
+}
+
+.tienda{
+    margin-top: 40px;
+    margin-bottom: 100px;
+}
+
+.encabezadoTienda{
+    margin-bottom: 50px;
+}
+
+.subtituloTienda{
+    font-size: 1.875rem;
+    line-height: 2rem;
+    font-weight: 300;
+}
+
+.grillaProductos{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 60px 15px;
+}
+
+.productoTienda img{
+    width: 100%;
+    height: auto;
+    display: block;
+    margin-bottom: 10px;
+}
+
+.productoTienda h3{
+    font-size: 1.5rem;
+    margin-bottom: 5px;
+}
+
+.productoTienda p{
+    font-size: 1.25rem;
+    margin-bottom: 10px;
+    font-weight: 300;
+}
+
+.botonProducto{
+    display: inline-block;
+    background-color: white;
+    color: black;
+    text-decoration: none;
+    padding: 8px 16px;
+    border-radius: 30px;
+    font-weight: 700;
+    transition: 0.3s;
+}
+
+.botonProducto:hover{
+    background-color: black;
+    color: white;
+    border: 2px solid white;
+}
+
+.detalleProducto{
+    display: grid;
+    grid-template-columns: 48% 47%;
+    gap: 5%;
+    margin-top: 40px;
+}
+
+.imagenDetalleProducto img{
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+.infoDetalleProducto h2{
+    font-size: 5rem;
+    line-height: 4.5rem;
+    margin-bottom: 20px;
+}
+
+.precioProducto{
+    font-size: 2.5rem;
+    margin-bottom: 20px;
+}
+
+.descripcionProducto{
+    font-size: 1.125rem;
+    line-height: 1.5rem;
+    margin-bottom: 20px;
+}
+
+.selectorTalle h3,
+.cantidadProducto h3{
+    font-size: 1.875rem;
+    margin-bottom: 8px;
+}
+
+.opcionesTalle{
+    display: flex;
+    gap: 18px;
+    margin-bottom: 20px;
+}
+
+.opcionesTalle input{
+    display: none;
+}
+
+.opcionesTalle label{
+    border: 2px solid white;
+    border-radius: 30px;
+    padding: 3px 18px;
+    font-size: 1.5rem;
+    cursor: pointer;
+}
+
+.opcionesTalle input:checked + label{
+    background-color: white;
+    color: black;
+}
+
+.controlCantidad{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 175px;
+    border: 2px solid white;
+    border-radius: 30px;
+    margin-bottom: 30px;
+}
+
+.controlCantidad button{
+    background: transparent;
+    border: none;
+    color: white;
+    font-size: 1.8rem;
+    padding: 0 14px;
+    cursor: pointer;
+}
+
+.controlCantidad span{
+    font-size: 1.5rem;
+}
+
+.botonComprar{
+    display: inline-block;
+    background-color: white;
+    color: black;
+    text-decoration: none;
+    border-radius: 40px;
+    padding: 12px 55px;
+    font-size: 1.75rem;
+    font-weight: 700;
+}
+
+.beneficiosProducto{
+    display: flex;
+    justify-content: space-around;
+    align-items: flex-start;
+    margin-top: 70px;
+    margin-bottom: 100px;
+}
+
+.beneficioProducto{
+    width: 30%;
+    text-align: center;
+}
+
+.beneficioProducto img{
+    width: 90px;
+    height: auto;
+    margin-bottom: 20px;
+}
+
+.beneficioProducto p{
+    font-size: 1.875rem;
+    line-height: 2rem;
+    font-weight: 600;
+}
+
+.pedido{
+    margin-top: 40px;
+    margin-bottom: 100px;
+}
+
+.tituloPedido{
+    font-size: 5rem;
+    margin-bottom: 40px;
+}
+
+.pasoCompra{
+    font-size: 1rem;
+    font-weight: 300;
+    margin-bottom: 12px;
+    letter-spacing: 0.02em;
+}
+
+.pasoCompra .acento{
+    font-weight: 600;
+}
+
+.contenidoPedido{
+    display: grid;
+    grid-template-columns: 52% 43%;
+    gap: 5%;
+}
+
+.formularioPedido{
+    width: 100%;
+}
+
+.campoPedido{
+    display: flex;
+    align-items: center;
+    width: 100%;
+    min-height: 38px;
+    padding: 6px 12px;
+    border: 2px solid white;
+    border-radius: 30px;
+    margin-bottom: 20px;
+}
+
+.campoPedido label{
+    font-weight: 600;
+    white-space: nowrap;
+}
+
+.campoPedido input{
+    flex: 1;
+    min-width: 0;
+    border: none;
+    outline: none;
+    background: transparent;
+    color: white;
+    font-family: Inter, sans-serif;
+    font-size: 1rem;
+}
+
+.campoPedido input,
+.campoPago input {
+    font-family: Inter, sans-serif;
+    font-weight: 300;
+}
+
+.filaPedido{
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    gap: 15px;
+}
+
+.filaPedido .campoPedido{
+    min-width: 0;
+}
+
+.botonContinuar{
+    display: block;
+    background-color: white;
+    color: black;
+    border: 2px solid white;
+    border-radius: 40px;
+    padding: 12px 35px;
+    font-family: Inter, sans-serif;
+    font-size: 1.75rem;
+    font-weight: 700;
+    cursor: pointer;
+    margin: 70px auto 0 auto;
+}
+
+.resumenPedido{
+    border-left: 2px solid white;
+    padding-left: 30px;
+}
+
+.resumenPedido h3{
+    font-size: 1.875rem;
+    margin-bottom: 30px;
+}
+
+.productoResumen{
+    display: flex;
+    align-items: flex-start;
+    gap: 25px;
+    margin-bottom: 50px;
+}
+
+.productoResumen img{
+    width: 140px;
+    height: auto;
+}
+
+.productoResumen h4{
+    font-size: 1.875rem;
+    line-height: 2rem;
+    margin-bottom: 15px;
+}
+
+.productoResumen p{
+    font-size: 1.5rem;
+    margin-bottom: 5px;
+}
+
+.totalPedido{
+    display: flex;
+    justify-content: space-between;
+    border-top: 2px solid white;
+    padding-top: 30px;
+    font-size: 1.875rem;
+    font-weight: 700;
+}
+
+.formularioPago{
+    width: 100%;
+}
+
+.metodosPago{
+    margin-bottom: 25px;
+}
+
+.opcionPago{
+    display: flex;
+    align-items: center;
+    gap: 25px;
+    width: 100%;
+    border: 2px solid white;
+    border-radius: 25px;
+    padding: 10px 20px;
+    margin-bottom: 20px;
+    cursor: pointer;
+}
+
+.opcionPago input{
+    width: 28px;
+    height: 28px;
+}
+
+.opcionPago img{
+    width: 65px;
+    height: auto;
+}
+
+.opcionPago strong{
+    font-size: 1.5rem;
+}
+
+.campoPago{
+    margin-bottom: 20px;
+}
+
+.campoPago label{
+    display: block;
+    font-size: 1rem;
+    font-weight: 600;
+    margin-bottom: 8px;
+}
+
+.campoPago input{
+    width: 100%;
+    height: 38px;
+    border: 2px solid white;
+    border-radius: 30px;
+    background: transparent;
+    color: white;
+    padding: 5px 12px;
+    outline: none;
+}
+
+.filaPago{
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 15px;
+}
+
+.confirmacionPedido{
+    margin-top: 70px;
+    margin-bottom: 100px;
+}
+
+.confirmacionPedido > h2{
+    font-size: 10rem;
+    line-height: 9rem;
+}
+
+.subtituloConfirmacion{
+    font-size: 3rem;
+    margin-bottom: 35px;
+}
+
+.ordenConfirmada{
+    border: 2px solid white;
+    border-radius: 50px;
+    padding: 30px 40px;
+    margin-bottom: 40px;
+}
+
+.ordenConfirmada > h3{
+    font-size: 2rem;
+    margin-bottom: 25px;
+}
+
+.productoConfirmado{
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+
+.productoConfirmado img{
+    width: 150px;
+    height: auto;
+}
+
+.datosProductoConfirmado{
+    flex: 1;
+}
+
+.datosProductoConfirmado h4{
+    font-size: 1.875rem;
+    margin-bottom: 10px;
+}
+
+.datosProductoConfirmado p{
+    font-size: 1.5rem;
+}
+
+.precioConfirmado{
+    font-size: 1.875rem;
+    font-weight: 700;
+}
+
+.totalConfirmado{
+    display: flex;
+    justify-content: space-between;
+    border-top: 2px solid white;
+    margin-top: 30px;
+    padding-top: 20px;
+    font-size: 1.875rem;
+    font-weight: 700;
+}
+
+.direccionConfirmacion{
+    display: flex;
+    align-items: center;
+    gap: 25px;
+    margin-left: 40px;
+    margin-bottom: 40px;
+}
+
+.direccionConfirmacion img{
+    width: 55px;
+    height: auto;
+}
+
+.direccionConfirmacion h3{
+    font-size: 1.5rem;
+}
+
+.direccionConfirmacion p{
+    font-size: 1.5rem;
+}
+
+.botonesConfirmacion{
+    display: flex;
+    justify-content: center;
+    gap: 35px;
+}
+
+.botonPrincipalConfirmacion,
+.botonSecundarioConfirmacion{
+    display: inline-block;
+    padding: 12px 55px;
+    border-radius: 40px;
+    text-decoration: none;
+    font-size: 1.75rem;
+    font-weight: 700;
+}
+
+.botonPrincipalConfirmacion{
+    background: white;
+    color: black;
+}
+
+.botonSecundarioConfirmacion{
+    border: 2px solid white;
+    color: white;
+}
+
+.paginaServicios .acento{
+    color: #FCC74B;
+}
+
+.paginaPortfolio .acento{
+    color: #F28983;
+}
+
+.paginaTienda .acento{
+    color: #E17126;
+}
+
+.paginaContacto .acento{
+    color: #C8D35F;
+}
+
+.paginaServicios .enlaceActivo{
+    border-bottom-color: #FCC74B !important;
+}
+
+.paginaPortfolio .enlaceActivo{
+    border-bottom-color: #F28983 !important;
+}
+
+.paginaTienda .enlaceActivo{
+    border-bottom-color: #E17126 !important;
+}
+
+.paginaContacto .enlaceActivo{
+    border-bottom-color: #C8D35F !important;
+}
+
+.paginaTienda .productoTienda > p,
+.paginaTienda .precioProducto{
+    color: #E17126;
+}
+
+.misPedidos{
+    margin-top: 40px;
+    margin-bottom: 100px;
+}
+
+.misPedidos > h2{
+    font-size: 5rem;
+    line-height: 5rem;
+    margin-bottom: 20px;
+}
+
+.subtituloMisPedidos{
+    font-size: 1.875rem;
+    line-height: 2rem;
+    font-weight: 300;
+    margin-bottom: 50px;
+}
+
+.listaPedidos{
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+
+.pedidoHistorial{
+    display: grid;
+    grid-template-columns: 140px 1fr 160px 150px;
+    grid-template-rows: auto auto;
+    align-items: center;
+    gap: 10px 25px;
+    border: 2px solid white;
+    border-radius: 30px;
+    padding: 15px 20px;
+}
+
+.pedidoHistorial img{
+    width: 140px;
+    height: 115px;
+    object-fit: cover;
+    border-radius: 18px;
+    grid-row: 1 / 3;
+}
+
+.datosPedidoHistorial{
+    align-self: center;
+}
+
+.datosPedidoHistorial h3{
+    font-size: 1.875rem;
+    margin-bottom: 8px;
+}
+
+.datosPedidoHistorial p{
+    font-size: 1.5rem;
+    line-height: 1.5rem;
+}
+
+.fechaPedido{
+    font-size: 1.5rem;
+    align-self: start;
+    padding-top: 5px;
+}
+
+.estadoPedido{
+    justify-self: end;
+    align-self: start;
+    padding: 8px 24px;
+    border-radius: 30px;
+    color: black;
+    font-weight: 700;
+}
+
+.estadoProceso{
+    background-color: orange;
+}
+
+.estadoEntregado{
+    background-color: lightgreen;
+}
+
+.totalPedidoHistorial{
+    grid-column: 3 / 5;
+    justify-self: end;
+    font-size: 1.875rem;
+    font-weight: 700;
+}
+
+.redes img{
+    display: none;
+}
+
+@media (min-width: 601px) and (max-width: 900px){
+
+    .ancho{
+        width: 100%;
+        max-width: none;
+        padding-left: 35px;
+        padding-right: 35px;
+    }
+
+    main{
+        min-height: 0;
+    }
+
+    .barraNav{
+        padding: 18px 0;
+    }
+
+    .barraNav .ancho{
+        flex-wrap: nowrap;
+        gap: 20px;
+    }
+
+    .logoSecciones{
+        width: 135px;
+        height: 35px;
+        margin-top: 5px;
+        flex-shrink: 0;
+    }
+
+    .enlacesNavInicio ul,
+    .enlacesNav ul{
+        gap: 1.3rem;
+    }
+
+    .enlacesNavInicio ul li a,
+    .enlacesNav ul li a{
+        font-size: 0.95rem;
+    }
+
+    #logo{
+        height: 170px;
+        margin-top: 30px;
+        background-position: left center;
+    }
+
+    .subtituloHero{
+        font-size: 1.6rem;
+        line-height: 1.7rem;
+    }
+
+    .parrafoHero{
+        font-size: 1rem;
+        line-height: 1.3rem;
+    }
+
+    .tituloIndexI,
+    .tituloIndexD{
+        font-size: 4rem;
+        line-height: 3.9rem;
+    }
+
+    .tituloIndexD{
+        max-width: 560px;
+    }
+
+    .columnasSobreNosotras{
+        gap: 6%;
+    }
+
+    .columnaIzquierdaIndex{
+        width: 55%;
+    }
+
+    .columnaDerechaIndex{
+        width: 39%;
+    }
+
+    .subtituloSobreNosotras{
+        font-size: 1.6rem;
+        line-height: 1.9rem;
+    }
+
+    .parrafoSobreNosotras,
+    .parrafoIndexI,
+    .parrafoIndexD{
+        font-size: 1rem;
+        line-height: 1.3rem;
+    }
+
+    .encabezadoServicios{
+        grid-template-columns: 32% 62%;
+        column-gap: 6%;
+    }
+
+    .filaServicio{
+        grid-template-columns: 32% 62%;
+        column-gap: 6%;
+    }
+
+    .tituloServicios{
+        font-size: 1.6rem;
+    }
+
+    .subtituloServicios{
+        font-size: 1.35rem;
+    }
+
+    .parrafoServicios,
+    .subParrafoServicios,
+    .parrafoPortfolio{
+        font-size: 1rem;
+        line-height: 1.3rem;
+    }
+
+    .imagenesServicios{
+        gap: 12px;
+        margin-bottom: 45px;
+    }
+
+    .encabezadoContacto{
+        margin-top: 30px;
+        margin-bottom: 35px;
+    }
+
+    .filaFormulario{
+        gap: 10px;
+    }
+
+    .campoFormulario label,
+    .campoFormulario input,
+    .campoFormulario select,
+    .campoFormulario textarea{
+        font-size: 0.9rem;
+    }
+
+    .tienda{
+        margin-top: 30px;
+        margin-bottom: 70px;
+    }
+
+    .encabezadoTienda{
+        margin-bottom: 35px;
+    }
+
+    .subtituloTienda{
+        font-size: 1.5rem;
+        line-height: 1.6rem;
+    }
+
+    .grillaProductos{
+        grid-template-columns: repeat(2, 1fr);
+        gap: 45px 20px;
+    }
+
+    .productoTienda h3{
+        font-size: 1.25rem;
+    }
+
+    .productoTienda p{
+        font-size: 1.1rem;
+    }
+
+    .detalleProducto{
+        display: block;
+        margin-top: 30px;
+    }
+
+    .imagenDetalleProducto{
+        width: 100%;
+        max-width: 620px;
+        margin: 0 auto 35px auto;
+    }
+
+    .imagenDetalleProducto img{
+        width: 100%;
+        height: auto;
+    }
+
+    .infoDetalleProducto{
+        width: 100%;
+        max-width: 620px;
+        margin: 0 auto;
+    }
+
+    .infoDetalleProducto h2{
+        font-size: 4rem;
+        line-height: 3.7rem;
+        margin-bottom: 15px;
+    }
+
+    .precioProducto{
+        font-size: 2.2rem;
+        margin-bottom: 15px;
+    }
+
+    .descripcionProducto{
+        font-size: 1rem;
+        line-height: 1.4rem;
+        max-width: 620px;
+    }
+
+    .selectorTalle h3,
+    .cantidadProducto h3{
+        font-size: 1.6rem;
+    }
+
+    .opcionesTalle label{
+        font-size: 1.3rem;
+        padding: 3px 16px;
+    }
+
+    .botonComprar{
+        font-size: 1.5rem;
+        padding: 11px 45px;
+    }
+
+    .beneficiosProducto{
+        margin-top: 60px;
+        margin-bottom: 70px;
+    }
+
+    .beneficioProducto img{
+        width: 75px;
+    }
+
+    .beneficioProducto p{
+        font-size: 1.5rem;
+        line-height: 1.6rem;
+    }
+
+    .pedido{
+        margin-top: 30px;
+        margin-bottom: 70px;
+    }
+
+    .tituloPedido{
+        font-size: 4rem;
+        margin-bottom: 30px;
+    }
+
+    .pasoCompra{
+        font-size: 0.9rem;
+        margin-bottom: 10px;
+    }
+
+    .contenidoPedido{
+        display: flex;
+        flex-direction: column;
+        gap: 40px;
+    }
+
+    .resumenPedido{
+        order: -1;
+        border-left: none;
+        border-bottom: 2px solid white;
+        padding-left: 0;
+        padding-bottom: 30px;
+    }
+
+    .resumenPedido h3{
+        font-size: 1.6rem;
+        margin-bottom: 20px;
+    }
+
+    .productoResumen{
+        margin-bottom: 25px;
+    }
+
+    .productoResumen img{
+        width: 120px;
+    }
+
+    .productoResumen h4{
+        font-size: 1.5rem;
+        line-height: 1.6rem;
+    }
+
+    .productoResumen p{
+        font-size: 1.2rem;
+    }
+
+    .totalPedido{
+        font-size: 1.5rem;
+        padding-top: 20px;
+    }
+
+    .formularioPedido,
+    .formularioPago{
+        width: 100%;
+        max-width: 650px;
+        margin: 0 auto;
+    }
+
+    .botonContinuar{
+        margin-top: 45px;
+    }
+
+    .confirmacionPedido{
+        margin-top: 50px;
+        margin-bottom: 70px;
+    }
+
+    .confirmacionPedido > h2{
+        font-size: 7rem;
+        line-height: 6.5rem;
+    }
+
+    .subtituloConfirmacion{
+        font-size: 2rem;
+    }
+
+    .ordenConfirmada{
+        padding: 25px 30px;
+        border-radius: 40px;
+    }
+
+    .productoConfirmado img{
+        width: 110px;
+    }
+
+    .datosProductoConfirmado h4{
+        font-size: 1.5rem;
+    }
+
+    .datosProductoConfirmado p,
+    .direccionConfirmacion p{
+        font-size: 1.2rem;
+    }
+
+    .precioConfirmado,
+    .totalConfirmado{
+        font-size: 1.5rem;
+    }
+
+    .direccionConfirmacion{
+        margin-left: 20px;
+    }
+
+    .botonPrincipalConfirmacion,
+    .botonSecundarioConfirmacion{
+        font-size: 1.3rem;
+        padding: 10px 35px;
+    }
+
+    .misPedidos{
+        margin-top: 30px;
+        margin-bottom: 70px;
+    }
+
+    .misPedidos > h2{
+        font-size: 4rem;
+        line-height: 4rem;
+        margin-bottom: 15px;
+    }
+
+    .subtituloMisPedidos{
+        font-size: 1.5rem;
+        line-height: 1.6rem;
+        margin-bottom: 35px;
+    }
+
+    .listaPedidos{
+        gap: 20px;
+    }
+
+    .pedidoHistorial{
+        grid-template-columns: 110px minmax(0, 1fr) auto;
+        grid-template-rows: auto auto auto;
+        gap: 8px 20px;
+        padding: 15px;
+        border-radius: 25px;
+    }
+
+    .pedidoHistorial img{
+        width: 110px;
+        height: 95px;
+        grid-column: 1;
+        grid-row: 1 / 4;
+    }
+
+    .datosPedidoHistorial{
+        grid-column: 2;
+        grid-row: 1 / 3;
+        min-width: 0;
+    }
+
+    .datosPedidoHistorial h3{
+        font-size: 1.4rem;
+        margin-bottom: 6px;
+    }
+
+    .datosPedidoHistorial p{
+        font-size: 1.1rem;
+        line-height: 1.25rem;
+    }
+
+    .fechaPedido{
+        grid-column: 3;
+        grid-row: 1;
+        font-size: 1rem;
+        white-space: nowrap;
+        padding-top: 2px;
+    }
+
+    .estadoPedido{
+        grid-column: 3;
+        grid-row: 2;
+        justify-self: end;
+        align-self: start;
+        font-size: 0.9rem;
+        padding: 6px 16px;
+    }
+
+    .totalPedidoHistorial{
+        grid-column: 2 / 4;
+        grid-row: 3;
+        justify-self: end;
+        font-size: 1.4rem;
+    }
+
+    .redes{
+        font-size: 1.2rem;
+        margin-top: 45px;
+    }
+
+    .footerInfo{
+        gap: 30px;
+        padding-bottom: 40px;
+    }
+
+    .footerIzquierda,
+    .footerDerecha{
+        font-size: 0.9rem;
+    }
+}
+
+@media (max-width: 600px){
+
+    .ancho{
+        width: 100%;
+        padding-left: 20px;
+        padding-right: 20px;
+    }
+
+    main{
+        min-height: 0;
+    }
+
+    .barraNav{
+        padding: 18px 0;
+    }
+
+    .barraNav .ancho{
+        flex-wrap: nowrap;
+        justify-content: flex-end;
+    }
+
+    #logo{
+        width: 100%;
+        height: 120px;
+        margin-top: 20px;
+        background-position: left center;
+    }
+
+    .logoSecciones{
+        width: 110px;
+        height: 30px;
+        margin: 0;
+    }
+
+    .enlacesNav,
+    .enlacesNavInicio{
+        display: none;
+    }
+
+    .botonMenu{
+        display: block;
+        margin-left: auto;
+    }
+
+    .menuMobile{
+        display: none;
+    }
+
+    .menuMobile.abierto{
+        display: block;
+        position: fixed;
+        top: 60px;
+        left: 20px;
+        right: 20px;
+        background-color: white;
+        color: black;
+        border-radius: 18px;
+        padding: 20px;
+        z-index: 20;
+    }
+
+    .menuMobile ul{
+        list-style: none;
+    }
+
+    .menuMobile ul li a{
+        display: block;
+        color: black;
+        text-decoration: none;
+        font-size: 3rem;
+        line-height: 3.5rem;
+        font-weight: 600;
+    }
+
+    .cerrarMenu{
+        background: none;
+        border: none;
+        color: black;
+        font-family: Inter, sans-serif;
+        font-size: 1rem;
+        margin-bottom: 10px;
+        cursor: pointer;
+    }
+
+    #logo{
+        height: 120px;
+        margin-top: 20px;
+    }
+
+    .subtituloHero{
+        font-size: 1.75rem;
+        line-height: 1.8rem;
+    }
+
+    .parrafoHero{
+        font-size: 1rem;
+    }
+
+    .tituloIndexI,
+    .tituloIndexD{
+        font-size: 2.5rem;
+        line-height: 2.6rem;
+        max-width: 100%;
+        text-align: left;
+        margin-left: 0;
+        margin-bottom: 20px;
+    }
+
+    .tituloIndexD{
+        margin-top: 40px;
+    }
+
+    .columnasSobreNosotras{
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .columnaIzquierdaIndex,
+    .columnaDerechaIndex{
+        width: 100%;
+    }
+
+    .subtituloSobreNosotras{
+        font-size: 1.5rem;
+        line-height: 1.8rem;
+    }
+
+    .parrafoSobreNosotras,
+    .parrafoIndexI,
+    .parrafoIndexD{
+        width: 100%;
+        font-size: 1rem;
+        line-height: 1.2rem;
+        text-align: left;
+    }
+
+    .imagenIndex{
+        margin-top: 30px;
+        margin-bottom: 30px;
+    }
+
+    .encabezadoServicios{
+        display: block;
+    }
+
+    .filaServicio{
+        display: block;
+    }
+
+    .tituloServicios{
+        font-size: 1.5rem;
+    }
+
+    .subtituloServicios{
+        font-size: 1.5rem;
+    }
+
+    .parrafoServicios,
+    .subParrafoServicios{
+        font-size: 1rem;
+        line-height: 1.2rem;
+        margin-top: 10px;
+        margin-bottom: 20px;
+    }
+
+    .imagenesServicios{
+        grid-template-columns: 2fr 1fr;
+        gap: 5px;
+        margin-bottom: 40px;
+    }
+
+    .imagenesServicios img:first-child{
+        grid-row: 1 / 3;
+    }
+
+    .parrafoPortfolio{
+        font-size: 1rem;
+        line-height: 1.2rem;
+    }
+
+    .encabezadoContacto{
+        margin-top: 25px;
+        margin-bottom: 25px;
+    }
+
+    .filaFormulario{
+        grid-template-columns: 1fr;
+        gap: 10px;
+        margin-bottom: 10px;
+    }
+
+    .campoFormulario{
+        min-height: 28px;
+        padding: 4px 8px;
+    }
+
+    .campoFormulario label,
+    .campoFormulario input,
+    .campoFormulario select,
+    .campoFormulario textarea{
+        font-size: 0.75rem;
+    }
+
+    .campoMensaje{
+        min-height: 60px;
+    }
+
+    .botonFormulario{
+        font-size: 1rem;
+        padding: 8px 18px;
+    }
+
+    .tienda{
+        margin-top: 20px;
+        margin-bottom: 50px;
+    }
+
+    .encabezadoTienda{
+        margin-bottom: 30px;
+    }
+
+    .subtituloTienda{
+        font-size: 1.25rem;
+        line-height: 1.2rem;
+    }
+
+    .grillaProductos{
+        grid-template-columns: repeat(2, 1fr);
+        gap: 35px 10px;
+    }
+
+    .productoTienda h3{
+        font-size: 0.9rem;
+    }
+
+    .productoTienda p{
+        font-size: 0.9rem;
+        margin-bottom: 6px;
+    }
+
+    .botonProducto{
+        font-size: 0.75rem;
+        padding: 5px 10px;
+    }
+
+    .detalleProducto{
+        display: block;
+        margin-top: 20px;
+    }
+
+    .imagenDetalleProducto{
+        margin-bottom: 15px;
+    }
+
+    .infoDetalleProducto h2{
+        font-size: 2.5rem;
+        line-height: 2.3rem;
+        margin-bottom: 10px;
+    }
+
+    .precioProducto{
+        font-size: 1.5rem;
+        margin-bottom: 10px;
+    }
+
+    .descripcionProducto{
+        font-size: 0.8rem;
+        line-height: 1rem;
+    }
+
+    .selectorTalle h3,
+    .cantidadProducto h3{
+        font-size: 1.5rem;
+    }
+
+    .opcionesTalle{
+        gap: 15px;
+    }
+
+    .opcionesTalle label{
+        font-size: 1.25rem;
+        padding: 2px 14px;
+    }
+
+    .controlCantidad{
+        width: 140px;
+    }
+
+    .botonComprar{
+        font-size: 1.25rem;
+        padding: 10px 40px;
+    }
+
+    .beneficiosProducto{
+        display: none;
+    }
+
+    .pedido{
+        margin-top: 20px;
+        margin-bottom: 50px;
+    }
+
+    .tituloPedido{
+        font-size: 2.5rem;
+        margin-bottom: 20px;
+    }
+
+    .pasoCompra{
+        font-size: 0.75rem;
+        margin-bottom: 8px;
+    }
+
+    .contenidoPedido{
+        display: flex;
+        flex-direction: column;
+    }
+
+    .resumenPedido{
+        order: -1;
+        border-left: none;
+        padding-left: 30px;
+        margin-bottom: 30px;
+    }
+
+    .resumenPedido h3{
+        font-size: 1.25rem;
+        margin-bottom: 8px;
+    }
+
+    .productoResumen{
+        gap: 8px;
+        margin-bottom: 15px;
+    }
+
+    .productoResumen img{
+        width: 85px;
+    }
+
+    .productoResumen h4{
+        font-size: 1rem;
+        line-height: 1.1rem;
+        margin-bottom: 3px;
+    }
+
+    .productoResumen p{
+        font-size: 0.9rem;
+        margin-bottom: 1px;
+    }
+
+    .totalPedido{
+        padding-top: 10px;
+        font-size: 1.25rem;
+    }
+
+    .campoPedido{
+        min-height: 28px;
+        padding: 4px 8px;
+        margin-bottom: 10px;
+    }
+
+    .campoPedido label,
+    .campoPedido input{
+        font-size: 0.7rem;
+    }
+
+    .filaPedido{
+        grid-template-columns: 1fr;
+        gap: 0;
+    }
+
+    .botonContinuar{
+        font-size: 1rem;
+        padding: 8px 22px;
+        margin-top: 30px;
+    }
+
+    .pago .resumenPedido{
+        display: none;
+    }
+
+    .opcionPago{
+        padding: 8px 15px;
+        gap: 15px;
+        margin-bottom: 10px;
+    }
+
+    .opcionPago input{
+        width: 25px;
+        height: 25px;
+    }
+
+    .opcionPago img{
+        width: 55px;
+    }
+
+    .opcionPago strong{
+        font-size: 1.1rem;
+    }
+
+    .campoPago{
+        margin-bottom: 12px;
+    }
+
+    .campoPago input{
+        height: 30px;
+    }
+
+    .filaPago{
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .confirmacionPedido{
+        margin-top: 30px;
+        margin-bottom: 50px;
+    }
+
+    .confirmacionPedido > h2{
+        font-size: 4rem;
+        line-height: 4rem;
+    }
+
+    .subtituloConfirmacion{
+        font-size: 1.25rem;
+        margin-bottom: 15px;
+    }
+
+    .ordenConfirmada{
+        border-radius: 30px;
+        padding: 15px 20px;
+        margin-bottom: 20px;
+    }
+
+    .ordenConfirmada > h3{
+        font-size: 0.9rem;
+        margin-bottom: 10px;
+    }
+
+    .productoConfirmado{
+        gap: 10px;
+    }
+
+    .productoConfirmado img{
+        width: 60px;
+    }
+
+    .datosProductoConfirmado h4{
+        font-size: 0.8rem;
+        margin-bottom: 3px;
+    }
+
+    .datosProductoConfirmado p{
+        font-size: 0.75rem;
+    }
+
+    .precioConfirmado{
+        font-size: 0.8rem;
+    }
+
+    .totalConfirmado{
+        margin-top: 10px;
+        padding-top: 8px;
+        font-size: 0.8rem;
+    }
+
+    .direccionConfirmacion{
+        gap: 12px;
+        margin-left: 15px;
+        margin-bottom: 20px;
+    }
+
+    .direccionConfirmacion img{
+        width: 30px;
+    }
+
+    .direccionConfirmacion h3{
+        font-size: 0.8rem;
+    }
+
+    .direccionConfirmacion p{
+        font-size: 0.7rem;
+    }
+
+    .botonesConfirmacion{
+        gap: 15px;
+    }
+
+    .botonPrincipalConfirmacion,
+    .botonSecundarioConfirmacion{
+        font-size: 0.8rem;
+        padding: 8px 20px;
+    }
+
+    .redes{
+        font-size: 1rem;
+        margin-top: 50px;
+    }
+
+    .redes ul{
+        gap: 10px;
+    }
+
+    .footerInfo{
+        gap: 20px;
+        padding-top: 10px;
+    }
+
+    .footerIzquierda,
+    .footerDerecha{
+        width: 48%;
+        font-size: 0.65rem;
+    }
+
+    .footerDerecha{
+        margin-top: 20px;
+    }
+
+    .misPedidos{
+        margin-top: 20px;
+        margin-bottom: 50px;
+    }
+
+    .misPedidos > h2{
+        font-size: 2.5rem;
+        line-height: 2.5rem;
+        margin-bottom: 10px;
+    }
+
+    .subtituloMisPedidos{
+        font-size: 1.2rem;
+        line-height: 1.25rem;
+        margin-bottom: 20px;
+    }
+
+    .listaPedidos{
+        gap: 12px;
+    }
+
+    .pedidoHistorial{
+        display: grid;
+        grid-template-columns: 65px minmax(0, 1fr) auto;
+        grid-template-rows: auto auto auto;
+        gap: 4px 8px;
+        padding: 8px;
+        border-radius: 16px;
+    }
+
+    .pedidoHistorial img{
+        width: 65px;
+        height: 60px;
+        object-fit: cover;
+        border-radius: 8px;
+        grid-column: 1;
+        grid-row: 1 / 4;
+    }
+
+    .datosPedidoHistorial{
+        grid-column: 2;
+        grid-row: 1 / 3;
+        min-width: 0;
+    }
+
+    .datosPedidoHistorial h3{
+        font-size: 0.75rem;
+        margin-bottom: 2px;
+    }
+
+    .datosPedidoHistorial p{
+        font-size: 0.68rem;
+        line-height: 0.75rem;
+    }
+
+    .fechaPedido{
+        grid-column: 3;
+        grid-row: 1;
+        font-size: 0.55rem;
+        white-space: nowrap;
+        padding-top: 0;
+    }
+
+    .estadoPedido{
+        grid-column: 3;
+        grid-row: 2;
+        justify-self: end;
+        align-self: start;
+        font-size: 0.5rem;
+        padding: 4px 8px;
+    }
+
+    .totalPedidoHistorial{
+        grid-column: 2 / 4;
+        grid-row: 3;
+        justify-self: end;
+        align-self: end;
+        font-size: 0.75rem;
+    }
+
+    .redes ul li span{
+        display: none;
+    }
+
+    .redes ul li img{
+        display: block;
+        width: 30px;
+        height: 30px;
+        object-fit: contain;
+    }
+
+    .redes ul{
+        align-items: center;
+    }
+
+    .redes ul li{
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+}

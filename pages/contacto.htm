@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Tuesday15 | Contacto</title>
+
+    <link rel="stylesheet" href="../style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Schoolbell&display=swap"
+        rel="stylesheet">
+</head>
+
+<body class="paginaContacto">
+
+<div class="fondoNegro">
+
+<header class="barraNav barraSticky">
+
+    <div class="ancho">
+
+        <h1 class="logoSecciones">
+            <a href="../index.html">Tuesday15</a>
+        </h1>
+
+        <button type="button" class="botonMenu">☰</button>
+
+        <nav class="enlacesNav">
+
+            <ul>
+                <li><a href="../index.html">Inicio</a></li>
+                <li><a href="servicios.html">Servicios</a></li>
+                <li><a href="portfolio.html">Portfolio</a></li>
+                <li><a href="tienda.html">Tienda</a></li>
+                <li><a href="contacto.htm" class="enlaceActivo">Contacto</a></li>
+            </ul>
+
+        </nav>
+
+        <nav class="menuMobile">
+
+            <button type="button" class="cerrarMenu">
+                Cerrar
+            </button>
+
+            <ul>
+                <li><a href="../index.html">Inicio</a></li>
+                <li><a href="servicios.html">Servicios</a></li>
+                <li><a href="portfolio.html">Portfolio</a></li>
+                <li><a href="tienda.html">Tienda</a></li>
+                <li><a href="contacto.htm">Contacto</a></li>
+            </ul>
+
+        </nav>
+
+    </div>
+
+</header>
+
+
+<main class="ancho">
+
+    <section class="contacto">
+
+        <header class="encabezadoContacto">
+
+            <h2 class="tituloIndexI">
+                Contacto
+            </h2>
+
+            <p class="subtituloHero">
+                ¿Tenés un
+                <span class="acento">proyecto</span>
+                en mente?
+                Nos encantaría
+                <span class="acento">conocerlo.</span>
+            </p>
+
+        </header>
+
+
+        <form class="formularioContacto">
+
+            <div class="filaFormulario">
+
+                <div class="campoFormulario">
+
+                    <label for="nombre">
+                        Nombre Completo*
+                    </label>
+
+                    <input type="text"
+                        id="nombre"
+                        name="nombre"
+                        required>
+
+                </div>
+
+
+                <div class="campoFormulario">
+
+                    <label for="telefono">
+                        Teléfono*
+                    </label>
+
+                    <input type="tel"
+                        id="telefono"
+                        name="telefono"
+                        required>
+
+                </div>
+
+            </div>
+
+
+            <div class="filaFormulario filaCompleta">
+
+                <div class="campoFormulario">
+
+                    <label for="correo">
+                        Correo electronico*
+                    </label>
+
+                    <input type="email"
+                        id="correo"
+                        name="correo"
+                        required>
+
+                </div>
+
+            </div>
+
+
+            <div class="filaFormulario">
+
+                <div class="campoFormulario">
+
+                    <label for="pais">
+                        ¿De que país nos escribís?*
+                    </label>
+
+                    <input type="text"
+                        id="pais"
+                        name="pais"
+                        required>
+
+                </div>
+
+
+                <div class="campoFormulario">
+
+                    <label for="proyecto">
+                        Nombre de tu proyecto
+                    </label>
+
+                    <input type="text"
+                        id="proyecto"
+                        name="proyecto">
+
+                </div>
+
+            </div>
+
+
+            <div class="filaFormulario filaCompleta">
+
+                <div class="campoFormulario">
+
+                    <label for="servicio">
+                        ¿Qué servicio necesitás?*
+                    </label>
+
+                    <select id="servicio"
+                        name="servicio"
+                        required>
+
+                        <option value=""></option>
+                        <option value="identidad">Identidad Visual</option>
+                        <option value="comunicacion">Estrategia de Comunicación</option>
+                        <option value="editorial">Diseño Editorial y Piezas Gráficas</option>
+                        <option value="redes">Diseño para Redes Sociales</option>
+                        <option value="asesoria">Asesorías Creativas</option>
+
+                    </select>
+
+                </div>
+
+            </div>
+
+
+            <div class="filaFormulario filaCompleta">
+
+                <div class="campoFormulario">
+
+                    <label for="etapa">
+                        ¿En qué etapa está tu proyecto?*
+                    </label>
+
+                    <select id="etapa"
+                        name="etapa"
+                        required>
+
+                        <option value=""></option>
+                        <option value="idea">Es una idea</option>
+                        <option value="inicio">Está comenzando</option>
+                        <option value="desarrollo">Está en desarrollo</option>
+                        <option value="renovacion">Necesita renovarse</option>
+
+                    </select>
+
+                </div>
+
+            </div>
+
+
+            <div class="filaFormulario filaCompleta">
+
+                <div class="campoFormulario campoMensaje">
+
+                    <label for="mensaje">
+                        Contanos más sobre tu proyecto
+                    </label>
+
+                    <textarea id="mensaje"
+                        name="mensaje"></textarea>
+
+                </div>
+
+            </div>
+
+
+            <div class="contenedorBoton">
+
+                <button type="submit"
+                    class="botonFormulario">
+
+                    Enviar mi idea
+
+                </button>
+
+            </div>
+
+        </form>
+
+    </section>
+
+</main>
+
+
+<footer class="ancho">
+
+    <div class="redes">
+
+        <ul>
+
+            <li>
+                <span>Instagram</span>
+                <img src="../img/instagram.png" alt="Instagram">
+            </li>
+
+            <li>
+                <span>Tiktok</span>
+                <img src="../img/tiktok.png" alt="TikTok">
+            </li>
+
+            <li>
+                <span>Behance</span>
+                <img src="../img/behance.png" alt="Behance">
+            </li>
+
+            <li>
+                <span>Pinterest</span>
+                <img src="../img/pinterest.png" alt="Pinterest">
+            </li>
+
+            <li>
+                <span>LinkedIn</span>
+                <img src="../img/linkedin.png" alt="LinkedIn">
+            </li>
+
+        </ul>
+
+    </div>
+
+
+    <div class="footerInfo">
+
+        <div class="footerIzquierda">
+
+            <h2 class="logoSecciones">
+                <a href="../index.html">
+                    Tuesday15
+                </a>
+            </h2>
+
+            <p>Tuesday 15 S.A.</p>
+            <p>Guido 1640, 6C CABA</p>
+            <p>Buenos Aires, Argentina</p>
+
+        </div>
+
+
+        <div class="footerDerecha">
+
+            <h3>
+                Unite a nuestro equipo
+            </h3>
+
+            <p>
+                Envianos tu CV y portfolio a
+            </p>
+
+            <p>
+                <a href="mailto:tuesday15.studio@gmail.com">
+                    tuesday15.studio@gmail.com
+                </a>
+            </p>
+
+        </div>
+
+    </div>
+
+</footer>
+
+</div>
+
+
+<script src="../script.js"></script>
+
+</body>
+
+</html>

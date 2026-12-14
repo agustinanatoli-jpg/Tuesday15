@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Tuesday15 | Tu pedido</title>
+
+    <link rel="stylesheet" href="../style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Schoolbell&display=swap"
+        rel="stylesheet">
+
+</head>
+
+<body class="paginaTienda">
+
+    <div class="fondoNegro">
+
+        <header class="barraNav barraSticky">
+
+            <div class="ancho">
+
+                <h1 class="logoSecciones">
+                    <a href="../index.html">Tuesday15</a>
+                </h1>
+
+                <button type="button" class="botonMenu">☰</button>
+
+                <nav class="enlacesNav">
+
+                    <ul>
+                        <li><a href="../index.html">Inicio</a></li>
+                        <li><a href="servicios.html">Servicios</a></li>
+                        <li><a href="portfolio.html">Portfolio</a></li>
+                        <li><a href="tienda.html" class="enlaceActivo">Tienda</a></li>
+                        <li><a href="contacto.htm">Contacto</a></li>
+                    </ul>
+
+                </nav>
+
+                <nav class="menuMobile">
+
+                    <button type="button" class="cerrarMenu">
+                        Cerrar
+                    </button>
+
+                    <ul>
+                        <li><a href="../index.html">Inicio</a></li>
+                        <li><a href="servicios.html">Servicios</a></li>
+                        <li><a href="portfolio.html">Portfolio</a></li>
+                        <li><a href="tienda.html">Tienda</a></li>
+                        <li><a href="contacto.htm">Contacto</a></li>
+                    </ul>
+
+                </nav>
+
+            </div>
+
+        </header>
+
+        <main class="ancho">
+
+            <section class="pedido">
+
+                <p class="pasoCompra">
+                    Paso 1 de 3 ·
+                    <span class="acento">Información de envío</span>
+                </p>
+
+                <h2 class="tituloPedido">
+                    Tu pedido
+                </h2>
+
+                <div class="contenidoPedido">
+
+                    <form class="formularioPedido" action="pago.html">
+
+                        <div class="campoPedido">
+
+                            <label for="nombrePedido">
+                                Nombre completo*
+                            </label>
+
+                            <input type="text"
+                                id="nombrePedido"
+                                name="nombre"
+                                required>
+
+                        </div>
+
+                        <div class="campoPedido">
+
+                            <label for="telefonoPedido">
+                                Teléfono*
+                            </label>
+
+                            <input type="tel"
+                                id="telefonoPedido"
+                                name="telefono"
+                                required>
+
+                        </div>
+
+                        <div class="campoPedido">
+
+                            <label for="correoPedido">
+                                Correo electrónico*
+                            </label>
+
+                            <input type="email"
+                                id="correoPedido"
+                                name="correo"
+                                required>
+
+                        </div>
+
+                        <div class="campoPedido">
+
+                            <label for="direccionPedido">
+                                Dirección*
+                            </label>
+
+                            <input type="text"
+                                id="direccionPedido"
+                                name="direccion"
+                                required>
+
+                        </div>
+
+                        <div class="filaPedido">
+
+                            <div class="campoPedido">
+
+                                <label for="ciudadPedido">
+                                    Ciudad*
+                                </label>
+
+                                <input type="text"
+                                    id="ciudadPedido"
+                                    name="ciudad"
+                                    required>
+
+                            </div>
+
+                            <div class="campoPedido">
+
+                                <label for="provinciaPedido">
+                                    Provincia*
+                                </label>
+
+                                <input type="text"
+                                    id="provinciaPedido"
+                                    name="provincia"
+                                    required>
+
+                            </div>
+
+                        </div>
+
+                        <div class="campoPedido">
+
+                            <label for="codigoPedido">
+                                Código postal*
+                            </label>
+
+                            <input type="text"
+                                id="codigoPedido"
+                                name="codigo"
+                                required>
+
+                        </div>
+
+                        <button type="submit"
+                            class="botonContinuar">
+
+                            Continuar al pago
+
+                        </button>
+
+                    </form>
+
+                    <aside class="resumenPedido">
+
+                        <h3>
+                            Resumen del pedido
+                        </h3>
+
+                        <div class="productoResumen">
+
+                            <img class="js-imagen-producto"
+                                src="../img/remera2.png"
+                                alt="Producto Tuesday15">
+
+                            <div>
+
+                                <h4 class="js-nombre-producto">
+                                    Remera Tuesday 15
+                                </h4>
+
+                                <p class="js-detalle-producto">
+                                    Talle: M - Cantidad: 1
+                                </p>
+
+                            </div>
+
+                        </div>
+
+                        <div class="totalPedido">
+
+                            <p>Total</p>
+
+                            <p class="js-precio-producto">
+                                $ 32.000
+                            </p>
+
+                        </div>
+
+                    </aside>
+
+                </div>
+
+            </section>
+
+        </main>
+
+        <footer class="ancho">
+
+            <div class="redes">
+
+                <ul>
+
+                    <li>
+                        <span>Instagram</span>
+                        <img src="../img/instagram.png" alt="Instagram">
+                    </li>
+
+                    <li>
+                        <span>Tiktok</span>
+                        <img src="../img/tiktok.png" alt="TikTok">
+                    </li>
+
+                    <li>
+                        <span>Behance</span>
+                        <img src="../img/behance.png" alt="Behance">
+                    </li>
+
+                    <li>
+                        <span>Pinterest</span>
+                        <img src="../img/pinterest.png" alt="Pinterest">
+                    </li>
+
+                    <li>
+                        <span>LinkedIn</span>
+                        <img src="../img/linkedin.png" alt="LinkedIn">
+                    </li>
+
+                </ul>
+
+            </div>
+
+            <div class="footerInfo">
+
+                <div class="footerIzquierda">
+
+                    <h2 class="logoSecciones">
+                        <a href="../index.html">Tuesday15</a>
+                    </h2>
+
+                    <p>Tuesday 15 S.A.</p>
+                    <p>Guido 1640, 6C CABA</p>
+                    <p>Buenos Aires, Argentina</p>
+
+                </div>
+
+                <div class="footerDerecha">
+
+                    <h3>Unite a nuestro equipo</h3>
+
+                    <p>Envianos tu CV y portfolio a</p>
+
+                    <p>
+                        <a href="mailto:tuesday15.studio@gmail.com">
+                            tuesday15.studio@gmail.com
+                        </a>
+                    </p>
+
+                </div>
+
+            </div>
+
+        </footer>
+
+    </div>
+
+    <script src="../script.js"></script>
+
+</body>
+
+</html>
